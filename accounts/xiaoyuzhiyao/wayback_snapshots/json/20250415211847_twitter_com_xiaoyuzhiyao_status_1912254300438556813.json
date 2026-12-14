@@ -1,0 +1,181 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1767820111602503680",
+    "conversation_id": "1912253948377125016",
+    "created_at": "2025-04-15T21:18:47.000Z",
+    "edit_controls": {
+      "editable_until": "2025-04-15T22:18:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1912254300438556813"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "1912254300438556813",
+    "in_reply_to_user_id": "1767820111602503680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1912253948377125016",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不是哥们取钱都不让我取 ？给个活路吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1912253940550209536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gomw087WEAA87b8.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1767820111602503680",
+        "conversation_id": "1912253948377125016",
+        "created_at": "2025-04-15T21:18:47.000Z",
+        "edit_controls": {
+          "editable_until": "2025-04-15T22:18:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1912254300438556813"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1912254300438556813",
+        "in_reply_to_user_id": "1767820111602503680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1912253948377125016",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不是哥们取钱都不让我取 ？给个活路吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1912253940550209536"
+          ]
+        },
+        "author_id": "1767820111602503680",
+        "conversation_id": "1912253948377125016",
+        "created_at": "2025-04-15T21:17:23.000Z",
+        "edit_controls": {
+          "editable_until": "2025-04-15T22:17:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1912253948377125016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vOdK3f3Wgc",
+              "end": 47,
+              "expanded_url": "https://x.com/xiaoyuzhiyao/status/1912253948377125016/photo/1",
+              "media_key": "3_1912253940550209536",
+              "start": 24,
+              "url": "https://t.co/vOdK3f3Wgc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1912253948377125016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢bro 这是什么顶级防盒措施 我能不能拒绝啊 https://t.co/vOdK3f3Wgc"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2024-03-13T07:49:01.000Z",
+        "description": "男娘（是一只布偶猫猫）｜好东西都在亮点里哦｜没有🚪 尽量都会回复｜169 45kg｜最好的女儿@misakixyg｜唯一的🥰人@zhileiqwq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 47,
+                "username": "misakixyg"
+              },
+              {
+                "end": 73,
+                "start": 63,
+                "username": "zhileiqwq"
+              }
+            ]
+          }
+        },
+        "id": "1767820111602503680",
+        "location": "机厅男厕所第一个隔间",
+        "name": "小雨",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909498465450967041/2qu_aeqO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2756,
+          "following_count": 6,
+          "like_count": 282,
+          "listed_count": 6,
+          "media_count": 79,
+          "tweet_count": 342
+        },
+        "username": "xiaoyuzhiyao",
+        "verified": true
+      }
+    ]
+  }
+}
